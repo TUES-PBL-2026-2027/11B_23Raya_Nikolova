@@ -1,4 +1,3 @@
-
 package bg.cookventory.service;
 
 import bg.cookventory.model.ShoppingItem;
