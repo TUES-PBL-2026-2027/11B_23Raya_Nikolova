@@ -15,3 +15,11 @@ C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\
 C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\repository\RecipeRepository.java
 C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\repository\ShoppingItemRepository.java
 C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\repository\UserRepository.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\IngredientService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\InventoryItemService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\MealPlanService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\PlannedMealService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\RecipeIngredientService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\RecipeService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\ShoppingItemService.java
+C:\TUES\11 class\Proekt\Cookventory\11B_23Raya_Nikolova\cookventory\backend\src\main\java\bg\cookventory\service\UserService.java
