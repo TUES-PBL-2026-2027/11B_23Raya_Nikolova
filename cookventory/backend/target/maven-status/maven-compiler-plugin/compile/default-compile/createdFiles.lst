@@ -1,0 +1,8 @@
+bg\cookventory\model\MealPlan.class
+bg\cookventory\model\Recipe.class
+bg\cookventory\CookventoryApplication.class
+bg\cookventory\model\User.class
+bg\cookventory\model\PlannedMeal.class
+bg\cookventory\model\ShoppingItem.class
+bg\cookventory\model\RecipeIngredient.class
+bg\cookventory\model\Ingredient.class

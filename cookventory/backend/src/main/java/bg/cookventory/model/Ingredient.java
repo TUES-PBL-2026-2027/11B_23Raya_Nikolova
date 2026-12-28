@@ -1,4 +1,4 @@
-package src.main.java.bg.cookventory.model;
+package bg.cookventory.model;
 
 public class Ingredient {
     
