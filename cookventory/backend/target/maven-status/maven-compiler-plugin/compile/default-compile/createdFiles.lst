@@ -1,4 +1,5 @@
 bg\cookventory\model\MealPlan.class
+bg\cookventory\model\InventoryItem.class
 bg\cookventory\model\Recipe.class
 bg\cookventory\CookventoryApplication.class
 bg\cookventory\model\User.class
